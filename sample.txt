@@ -1,4 +1,3 @@
 Initial content
 Test
-
-Hi hello
+Remote change
